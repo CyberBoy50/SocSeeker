@@ -1,0 +1,9 @@
+Nov 28 10:00:01 WEB-01 sshd[1234]: Failed password for alice from 203.0.113.7 port 51234 ssh2
+Nov 28 10:01:02 WEB-01 sshd[1234]: Failed password for alice from 203.0.113.7 port 51235 ssh2
+Nov 28 10:02:03 WEB-01 sshd[1234]: Failed password for alice from 203.0.113.7 port 51236 ssh2
+Nov 28 10:03:04 WEB-01 sshd[1234]: Failed password for alice from 203.0.113.7 port 51237 ssh2
+Nov 28 10:04:05 WEB-01 sshd[1234]: Failed password for alice from 203.0.113.7 port 51238 ssh2
+Nov 28 10:05:06 WEB-01 sshd[1234]: Failed password for alice from 203.0.113.7 port 51239 ssh2
+Nov 28 10:06:07 WEB-01 sshd[1234]: Accepted password for alice from 203.0.113.7 port 51234 ssh2
+Nov 28 10:07:08 WEB-01 sshd[1234]: pam_unix(sshd:session): session opened for user alice by (uid=0)
+Nov 28 10:08:09 WEB-01 sudo: alice : TTY=pts/0 ; USER=root ; COMMAND=/bin/cat /var/log/auth.log

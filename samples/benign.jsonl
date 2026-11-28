@@ -1,0 +1,7 @@
+{"timestamp": "2026-11-28T09:00:00Z", "host": "WEB-01", "user": "alice", "src_ip": "10.0.0.11", "action": "login_success", "outcome": "success", "location": "Lahore, PK", "message": "User alice logged in successfully from Lahore, PK"}
+{"timestamp": "2026-11-28T09:05:00Z", "host": "WEB-01", "user": "bob", "src_ip": "10.0.0.12", "action": "login_success", "outcome": "success", "location": "Lahore, PK", "message": "User bob logged in successfully from Lahore, PK"}
+{"timestamp": "2026-11-28T09:10:00Z", "host": "WEB-01", "src_ip": "10.0.0.11", "action": "http_request", "outcome": "success", "message": "GET /dashboard HTTP/1.1 from 10.0.0.11"}
+{"timestamp": "2026-11-28T09:12:00Z", "host": "WEB-01", "src_ip": "10.0.0.12", "action": "http_request", "outcome": "success", "message": "GET /reports/weekly HTTP/1.1 from 10.0.0.12"}
+{"timestamp": "2026-11-28T09:15:00Z", "host": "DB-01", "user": "carol", "action": "file_download", "outcome": "success", "bytes_out": 204800, "message": "Small report download by carol: 200 KB"}
+{"timestamp": "2026-11-28T09:20:00Z", "host": "WS-12", "user": "dave", "action": "dns_query", "outcome": "success", "query": "www.example.com", "message": "DNS query for www.example.com"}
+{"timestamp": "2026-11-28T09:25:00Z", "host": "WEB-01", "user": "alice", "src_ip": "10.0.0.11", "action": "login_success", "outcome": "success", "message": "Accepted password for alice from 10.0.0.11 port 51234 ssh2"}

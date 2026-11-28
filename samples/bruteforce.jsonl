@@ -1,0 +1,7 @@
+{"timestamp": "2026-11-28T10:00:00Z", "host": "WEB-01", "user": "alice", "src_ip": "203.0.113.7", "action": "login_failed", "outcome": "failure", "message": "Failed password for alice from 203.0.113.7 port 51234 ssh2"}
+{"timestamp": "2026-11-28T10:01:00Z", "host": "WEB-01", "user": "alice", "src_ip": "203.0.113.7", "action": "login_failed", "outcome": "failure", "message": "Failed password for alice from 203.0.113.7 port 51234 ssh2"}
+{"timestamp": "2026-11-28T10:02:00Z", "host": "WEB-01", "user": "alice", "src_ip": "203.0.113.7", "action": "login_failed", "outcome": "failure", "message": "Failed password for alice from 203.0.113.7 port 51234 ssh2"}
+{"timestamp": "2026-11-28T10:03:00Z", "host": "WEB-01", "user": "alice", "src_ip": "203.0.113.7", "action": "login_failed", "outcome": "failure", "message": "Failed password for alice from 203.0.113.7 port 51234 ssh2"}
+{"timestamp": "2026-11-28T10:04:00Z", "host": "WEB-01", "user": "alice", "src_ip": "203.0.113.7", "action": "login_failed", "outcome": "failure", "message": "Failed password for alice from 203.0.113.7 port 51234 ssh2"}
+{"timestamp": "2026-11-28T10:05:00Z", "host": "WEB-01", "user": "alice", "src_ip": "203.0.113.7", "action": "login_failed", "outcome": "failure", "message": "Failed password for alice from 203.0.113.7 port 51234 ssh2"}
+{"timestamp": "2026-11-28T10:06:00Z", "host": "WEB-01", "user": "alice", "src_ip": "203.0.113.7", "action": "login_success", "outcome": "success", "message": "Accepted password for alice from 203.0.113.7 port 51234 ssh2"}
